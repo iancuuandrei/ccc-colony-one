@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="328" viewBox="0 0 980 328" role="img" aria-labelledby="ccc-pipe-dark">
+  <title id="ccc-pipe-dark">Colony: One Level 4 Training and ONNX Export Pipeline</title>
+  <defs>
+    <marker id="cc-arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8" />
+    </marker>
+    <marker id="cc-arr-green-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3fb950" />
+    </marker>
+  </defs>
+
+  <rect width="980" height="328" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+
+  <!-- Column 1: Distributed Actors -->
+  <text x="24" y="30" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600">1. CONTINUOUS SELF-PLAY ACTORS</text>
+
+  <g transform="translate(24, 44)">
+    <rect width="234" height="74" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Local PC + 16-vCPU VPS</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">24 local procs + vps_sync.py</text>
+    <text x="14" y="57" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">~160 pos/s under exact referee MCTS</text>
+  </g>
+
+  <g transform="translate(24, 130)">
+    <rect width="234" height="74" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Playout-Cap &amp; Hard Restarts</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">250-sim policy / 100-sim value</text>
+    <text x="14" y="57" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">35% restarts from high |z - Q| pool</text>
+  </g>
+
+  <g transform="translate(24, 216)">
+    <rect width="234" height="74" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Site Reanalyse &amp; Certificates</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">800-sim re-search on real losses</text>
+    <text x="14" y="57" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8">Verified tactics + opponent pool</text>
+  </g>
+
+  <path d="M 258 81 L 300 132" fill="none" stroke="#38bdf8" stroke-width="1.7" marker-end="url(#cc-arr-dark)" />
+  <path d="M 258 167 L 300 167" fill="none" stroke="#38bdf8" stroke-width="1.7" marker-end="url(#cc-arr-dark)" />
+  <path d="M 258 253 L 300 202" fill="none" stroke="#38bdf8" stroke-width="1.7" marker-end="url(#cc-arr-dark)" />
+
+  <!-- Column 2: Async Learner & Composed ONNX -->
+  <text x="308" y="30" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600">2. GPU LEARNER &amp; COMPOSED ONNX GRAPH</text>
+  <rect x="308" y="44" width="334" height="246" rx="10" fill="#1c2128" stroke="#38bdf8" stroke-width="1.6" />
+  <text x="326" y="70" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="14" font-weight="700">80ch × 6 SE-ResNet + Exact Rules</text>
+  <text x="326" y="88" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Single ONNX ≤ 5 MiB · allow-listed ops only</text>
+
+  <g transform="translate(326, 102)">
+    <rect width="298" height="80" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Async Learner (RTX 5050 / RunPod)</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">600k sliding window · 8x symmetry</text>
+    <text x="14" y="57" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Soft-Z (0.8z + 0.2Q) · Net2Net widen</text>
+    <text x="14" y="72" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Main vs variant A/B on identical data</text>
+  </g>
+
+  <g transform="translate(326, 194)">
+    <rect width="298" height="82" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.3" />
+    <text x="14" y="23" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">In-Graph Exact Tactical Layers</text>
+    <text x="14" y="41" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">33 planes (16 raw + 17 attack geom.)</text>
+    <text x="14" y="57" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">R1 + R2 forced-win override (+30 logit)</text>
+    <text x="14" y="72" fill="#3fb950" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.8">Exact bare-Kernel solver + [-1,1] Clip</text>
+  </g>
+
+  <path d="M 642 126 L 686 92" fill="none" stroke="#3fb950" stroke-width="1.7" marker-end="url(#cc-arr-green-dark)" />
+  <path d="M 642 208 L 686 240" fill="none" stroke="#3fb950" stroke-width="1.7" marker-end="url(#cc-arr-green-dark)" />
+
+  <!-- Column 3: Validation & Promotion -->
+  <text x="694" y="30" fill="#3fb950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="11" font-weight="600">3. PAIRED GATE &amp; TOURNAMENT</text>
+
+  <g transform="translate(694, 44)">
+    <rect width="262" height="114" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.3" />
+    <text x="14" y="24" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Paired Arena Gate (arena.py)</text>
+    <text x="14" y="44" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">400 paired games · 100 referee sims</text>
+    <text x="14" y="61" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Every seed played as Cyan &amp; Magenta</text>
+    <text x="14" y="78" fill="#38bdf8" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Promote at >= 52% (~6–8 min cycle)</text>
+    <text x="14" y="96" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">Official Linux validator (2s / 15s caps)</text>
+  </g>
+
+  <g transform="translate(694, 174)">
+    <rect width="262" height="116" rx="8" fill="#161b22" stroke="#3fb950" stroke-width="1.3" />
+    <text x="14" y="24" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="12.5" font-weight="700">Final Submission: gen12</text>
+    <text x="14" y="44" fill="#3fb950" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">1st Cluj · 7th Worldwide</text>
+    <text x="14" y="62" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">69.25% vs gen09 (400 paired games)</text>
+    <text x="14" y="79" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">release/gen12/model.onnx</text>
+    <text x="14" y="96" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">SHA-256 pinned in sync_allowlist.json</text>
+  </g>
+
+  <text x="490" y="313" text-anchor="middle" fill="#8b949e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Every promoted model immediately updates loop_state.json so all local and VPS actors self-play with the newest champion</text>
+</svg>

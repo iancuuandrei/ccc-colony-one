@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="128" viewBox="0 0 520 128" role="img" aria-labelledby="colony-title-light">
+  <title id="colony-title-light">Colony: One</title>
+  <g transform="translate(216, 6)">
+    <rect x="8" y="8" width="72" height="72" rx="12" fill="none" stroke="#cf222e" stroke-width="2" stroke-dasharray="6 4" opacity="0.65" />
+    <rect x="20" y="20" width="48" height="48" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.6" />
+    <line x1="36" y1="20" x2="36" y2="68" stroke="#d0d7de" stroke-width="1" />
+    <line x1="52" y1="20" x2="52" y2="68" stroke="#d0d7de" stroke-width="1" />
+    <line x1="20" y1="36" x2="68" y2="36" stroke="#d0d7de" stroke-width="1" />
+    <line x1="20" y1="52" x2="68" y2="52" stroke="#d0d7de" stroke-width="1" />
+    <line x1="31" y1="57" x2="57" y2="31" stroke="#0969da" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+    <circle cx="28" cy="60" r="6" fill="#0969da" />
+    <circle cx="60" cy="28" r="6" fill="#bf3989" />
+    <circle cx="44" cy="44" r="3.8" fill="#ffffff" stroke="#1a7f37" stroke-width="2" />
+  </g>
+  <text x="260" y="116" text-anchor="middle" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="34" font-weight="700" letter-spacing="-1.0">Colony: One</text>
+</svg>

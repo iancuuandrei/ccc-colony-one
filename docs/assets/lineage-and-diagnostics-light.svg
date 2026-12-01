@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="320" viewBox="0 0 980 320" role="img" aria-labelledby="ccc-chart-light">
+  <title id="ccc-chart-light">Colony: One Paired Arena Gate Progression and Live Tournament Value MSE by Game Phase</title>
+
+  <rect width="980" height="320" rx="12" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- LEFT PANEL -->
+  <text x="24" y="30" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="13.5" font-weight="700">Paired Arena Gate Win Rate (vs Predecessor)</text>
+  <text x="24" y="47" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">400 paired games · 100 referee sims · promote >= 52%</text>
+
+  <line x1="54" y1="72" x2="468" y2="72" stroke="#eaeef2" stroke-width="1" />
+  <line x1="54" y1="133" x2="468" y2="133" stroke="#eaeef2" stroke-width="1" />
+  <line x1="54" y1="195" x2="468" y2="195" stroke="#eaeef2" stroke-width="1" />
+  <line x1="54" y1="256" x2="468" y2="256" stroke="#d0d7de" stroke-width="1" />
+  <line x1="54" y1="219" x2="468" y2="219" stroke="#bc4c00" stroke-width="1.3" stroke-dasharray="4 3" />
+  <text x="46" y="222" text-anchor="end" fill="#bc4c00" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="600">52%</text>
+
+  <text x="46" y="76" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">100%</text>
+  <text x="46" y="137" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">80%</text>
+  <text x="46" y="199" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">60%</text>
+  <text x="46" y="260" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">40%</text>
+
+  <rect x="62" y="81" width="22" height="175" rx="3" fill="#0969da" />
+  <text x="73" y="76" text-anchor="middle" fill="#0969da" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">97</text>
+  <text x="73" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g01</text>
+
+  <rect x="96" y="141" width="22" height="115" rx="3" fill="#0969da" opacity="0.82" />
+  <text x="107" y="136" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">78</text>
+  <text x="107" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g02</text>
+
+  <rect x="130" y="152" width="22" height="104" rx="3" fill="#0969da" opacity="0.82" />
+  <text x="141" y="147" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">74</text>
+  <text x="141" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g03</text>
+
+  <rect x="164" y="195" width="22" height="61" rx="3" fill="#0969da" opacity="0.82" />
+  <text x="175" y="190" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">60</text>
+  <text x="175" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g04</text>
+
+  <rect x="198" y="164" width="22" height="92" rx="3" fill="#0969da" opacity="0.82" />
+  <text x="209" y="159" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">70</text>
+  <text x="209" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g05</text>
+
+  <rect x="232" y="151" width="22" height="105" rx="3" fill="#0969da" opacity="0.82" />
+  <text x="243" y="146" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">74</text>
+  <text x="243" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g06</text>
+
+  <rect x="266" y="194" width="22" height="62" rx="3" fill="#0969da" opacity="0.82" />
+  <text x="277" y="189" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">60</text>
+  <text x="277" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g07</text>
+
+  <rect x="300" y="207" width="22" height="49" rx="3" fill="#8250df" />
+  <text x="311" y="202" text-anchor="middle" fill="#8250df" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">56</text>
+  <text x="311" y="271" text-anchor="middle" fill="#8250df" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5">80×6</text>
+
+  <rect x="334" y="148" width="22" height="108" rx="3" fill="#8250df" />
+  <text x="345" y="143" text-anchor="middle" fill="#8250df" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">75</text>
+  <text x="345" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g09</text>
+
+  <rect x="368" y="218" width="22" height="38" rx="3" fill="#8250df" opacity="0.78" />
+  <text x="379" y="213" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">52</text>
+  <text x="379" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g10</text>
+
+  <rect x="402" y="221" width="22" height="35" rx="3" fill="#eaeef2" stroke="#cf222e" stroke-width="1" stroke-dasharray="2 2" />
+  <text x="413" y="216" text-anchor="middle" fill="#cf222e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">51.5</text>
+  <text x="413" y="271" text-anchor="middle" fill="#cf222e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">g11</text>
+
+  <rect x="436" y="186" width="22" height="70" rx="3" fill="#1a7f37" />
+  <text x="447" y="181" text-anchor="middle" fill="#1a7f37" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700">63</text>
+  <text x="447" y="271" text-anchor="middle" fill="#1a7f37" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700">g12*</text>
+
+  <rect x="54" y="288" width="10" height="10" rx="2" fill="#0969da" />
+  <text x="69" y="297" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">48ch×5</text>
+  <rect x="122" y="288" width="10" height="10" rx="2" fill="#8250df" />
+  <text x="137" y="297" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">80ch×6 (Net2Net)</text>
+  <rect x="242" y="288" width="10" height="10" rx="2" fill="#1a7f37" />
+  <text x="257" y="297" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">gen12 final (69% vs gen09)</text>
+
+  <line x1="496" y1="20" x2="496" y2="300" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- RIGHT PANEL -->
+  <text x="520" y="30" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'IBM Plex Sans', sans-serif" font-size="13.5" font-weight="700">Live Site Value Error by Phase (MSE ↓)</text>
+  <text x="520" y="47" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">28 real tournament games · late-game Round 17+ drift</text>
+
+  <line x1="556" y1="72" x2="952" y2="72" stroke="#eaeef2" stroke-width="1" />
+  <line x1="556" y1="118" x2="952" y2="118" stroke="#eaeef2" stroke-width="1" />
+  <line x1="556" y1="164" x2="952" y2="164" stroke="#eaeef2" stroke-width="1" />
+  <line x1="556" y1="210" x2="952" y2="210" stroke="#eaeef2" stroke-width="1" />
+  <line x1="556" y1="256" x2="952" y2="256" stroke="#d0d7de" stroke-width="1" />
+
+  <text x="548" y="76" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">1.6</text>
+  <text x="548" y="122" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">1.2</text>
+  <text x="548" y="168" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">0.8</text>
+  <text x="548" y="214" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">0.4</text>
+  <text x="548" y="260" text-anchor="end" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">0.0</text>
+
+  <rect x="570" y="162" width="16" height="94" rx="2" fill="#0969da" />
+  <rect x="589" y="216" width="16" height="40" rx="2" fill="#1a7f37" />
+  <rect x="608" y="166" width="16" height="90" rx="2" fill="#cf222e" />
+  <text x="597" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">gen07</text>
+
+  <rect x="648" y="169" width="16" height="87" rx="2" fill="#0969da" />
+  <rect x="667" y="210" width="16" height="46" rx="2" fill="#1a7f37" />
+  <rect x="686" y="147" width="16" height="109" rx="2" fill="#cf222e" />
+  <text x="675" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">gen09</text>
+
+  <rect x="726" y="167" width="16" height="89" rx="2" fill="#0969da" />
+  <rect x="745" y="212" width="16" height="44" rx="2" fill="#1a7f37" />
+  <rect x="764" y="103" width="16" height="153" rx="2" fill="#cf222e" />
+  <text x="772" y="98" text-anchor="middle" fill="#cf222e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">1.33</text>
+  <text x="753" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">gen10</text>
+
+  <rect x="804" y="171" width="16" height="85" rx="2" fill="#0969da" />
+  <rect x="823" y="218" width="16" height="38" rx="2" fill="#1a7f37" />
+  <rect x="842" y="95" width="16" height="161" rx="2" fill="#cf222e" />
+  <text x="850" y="90" text-anchor="middle" fill="#cf222e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" font-weight="700">1.40</text>
+  <text x="831" y="271" text-anchor="middle" fill="#1f2328" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">gen12</text>
+
+  <rect x="882" y="169" width="16" height="87" rx="2" fill="#0969da" />
+  <rect x="901" y="217" width="16" height="39" rx="2" fill="#1a7f37" />
+  <rect x="920" y="174" width="16" height="82" rx="2" fill="#cf222e" />
+  <text x="928" y="169" text-anchor="middle" fill="#1a7f37" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9">0.71</text>
+  <text x="909" y="271" text-anchor="middle" fill="#59636e" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">E5</text>
+
+  <rect x="556" y="288" width="10" height="10" rx="2" fill="#0969da" />
+  <text x="571" y="297" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">Rounds 1–8</text>
+  <rect x="652" y="288" width="10" height="10" rx="2" fill="#1a7f37" />
+  <text x="667" y="297" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">Rounds 9–16</text>
+  <rect x="756" y="288" width="10" height="10" rx="2" fill="#cf222e" />
+  <text x="771" y="297" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5">Rounds 17+ (late game)</text>
+</svg>
