@@ -1,18 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/readme-header-dark.svg">
-  <img src="docs/assets/readme-header-light.svg" width="440" height="108" alt="Colony: One">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-banner-dark.png">
+  <img src="docs/assets/hero-banner-light.png" alt="Colony: One — Cloudflight Coding Contest 2026 Level 4 (1st in Cluj, 7th Worldwide)" width="100%">
 </picture>
-
-**Policy/Value Residual Network + Exact In-Graph Tactics for Cloudflight Coding Contest 2026 (Level 4)**
-
-*1st in Cluj · 7th Worldwide — going from a hand-built heuristic to a 12-generation self-play ONNX evaluator in one afternoon.*
-
-[![Standing: 1st Cluj / 7th Global](https://img.shields.io/badge/CCC%202026-1st%20Cluj%20%C2%B7%207th%20Worldwide-2ea44f)](#lineage-and-results)
-[![PyTorch](https://img.shields.io/badge/PyTorch-Self--Play%20RL-EE4C2C?logo=pytorch&logoColor=white)](train.py)
-[![ONNX <= 5 MiB](https://img.shields.io/badge/ONNX-%E2%89%A45%20MiB%20Contract-005CED?logo=onnx&logoColor=white)](check_onnx.py)
-[![Final Model: gen12](https://img.shields.io/badge/Final%20Upload-gen12%20(69%25%20vs%20gen09)-0969da)](release/gen12/model.onnx)
 
 <p>
   <a href="#the-problem"><strong>The Problem</strong></a> &nbsp;&middot;&nbsp;
@@ -61,8 +52,8 @@ This README explains the game constraints, the self-play and ONNX pipeline, ever
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/pipeline-dark.svg">
-    <img src="docs/assets/pipeline-light.svg" alt="Colony: One distributed self-play, GPU learner with in-graph exact tactical rules, and paired arena gate pipeline" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/pipeline-dark.png">
+    <img src="docs/assets/pipeline-light.png" alt="Colony: One distributed self-play, GPU learner with in-graph exact tactical rules, and paired arena gate pipeline" width="100%">
   </picture>
 </p>
 
@@ -79,8 +70,8 @@ This README explains the game constraints, the self-play and ONNX pipeline, ever
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lineage-and-diagnostics-dark.svg">
-    <img src="docs/assets/lineage-and-diagnostics-light.svg" alt="Paired arena gate win rates from gen01 to gen12 and live tournament value MSE by game phase" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/lineage-and-diagnostics-dark.png">
+    <img src="docs/assets/lineage-and-diagnostics-light.png" alt="Paired arena gate win rates from gen01 to gen12 and live tournament value MSE by game phase" width="100%">
   </picture>
 </p>
 
